@@ -27,7 +27,7 @@ import com.google.common.io.BaseEncoding;
 import de.themoep.resourcepacksplugin.core.events.IResourcePackSelectEvent;
 import de.themoep.resourcepacksplugin.core.events.IResourcePackSelectEvent.Status;
 import de.themoep.resourcepacksplugin.core.events.IResourcePackSendEvent;
-import org.checkerframework.checker.nullness.qual.NonNull;
+import org.jspecify.annotations.NonNull;
 
 import java.io.File;
 import java.io.IOException;
