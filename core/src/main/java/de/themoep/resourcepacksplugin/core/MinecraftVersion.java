@@ -23,6 +23,7 @@ import java.util.Map;
  */
 
 public enum MinecraftVersion {
+    MINECRAFT_26_4(778),
     MINECRAFT_26_3(777),
     MINECRAFT_26_2(776),
     MINECRAFT_26_1(775),
